@@ -1,0 +1,48 @@
+print_label:
+  name: Print Label
+  description: Print a label on a connected DYMO printer via Labelle Web.
+  fields:
+    widgets:
+      name: Widgets
+      description: List of widget objects defining the label content.
+      required: true
+      example: '[{"type": "text", "content": "Hello World"}]'
+      selector:
+        object:
+    settings:
+      name: Settings
+      description: Optional print settings (e.g., tape size, margins).
+      required: false
+      example: '{"tape_size": 12}'
+      selector:
+        object:
+    printer_id:
+      name: Printer ID
+      description: Target a specific printer when multiple are connected.
+      required: false
+      example: "printer_0"
+      selector:
+        text:
+
+preview:
+  name: Preview
+  description: Generate a PNG preview of a label without printing.
+  fields:
+    widgets:
+      name: Widgets
+      description: List of widget objects defining the label content.
+      required: true
+      example: '[{"type": "text", "content": "Hello World"}]'
+      selector:
+        object:
+    settings:
+      name: Settings
+      description: Optional print settings (e.g., tape size, margins).
+      required: false
+      example: '{"tape_size": 12}'
+      selector:
+        object:
+
+refresh_printers:
+  name: Refresh Printers
+  description: Re-scan for connected printers and update entities.
