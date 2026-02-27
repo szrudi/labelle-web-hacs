@@ -6,14 +6,14 @@ print_label:
       name: Widgets
       description: List of widget objects defining the label content.
       required: true
-      example: '[{"type": "text", "content": "Hello World"}]'
+      example: '[{"type": "text", "text": "Hello World"}]'
       selector:
         object:
     settings:
       name: Settings
-      description: Optional print settings (e.g., tape size, margins).
+      description: Optional print settings (e.g., tapeSizeMm, marginPx).
       required: false
-      example: '{"tape_size": 12}'
+      example: '{"tapeSizeMm": 12}'
       selector:
         object:
     printer_id:
@@ -32,14 +32,14 @@ preview:
       name: Widgets
       description: List of widget objects defining the label content.
       required: true
-      example: '[{"type": "text", "content": "Hello World"}]'
+      example: '[{"type": "text", "text": "Hello World"}]'
       selector:
         object:
     settings:
       name: Settings
-      description: Optional print settings (e.g., tape size, margins).
+      description: Optional print settings (e.g., tapeSizeMm, marginPx).
       required: false
-      example: '{"tape_size": 12}'
+      example: '{"tapeSizeMm": 12}'
       selector:
         object:
 

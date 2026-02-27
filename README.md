@@ -52,9 +52,9 @@ service: labelle_web.print_label
 data:
   widgets:
     - type: text
-      content: "Hello World"
+      text: "Hello World"
   settings:
-    tape_size: 12
+    tapeSizeMm: 12
   printer_id: "printer_0"  # optional
 ```
 
@@ -67,7 +67,7 @@ service: labelle_web.preview
 data:
   widgets:
     - type: text
-      content: "Preview me"
+      text: "Preview me"
 ```
 
 ### `labelle_web.refresh_printers`
@@ -94,7 +94,7 @@ automation:
         data:
           widgets:
             - type: text
-              content: "Someone is at the door!"
+              text: "Someone is at the door!"
 ```
 
 ### Print the shopping list on demand
@@ -108,7 +108,7 @@ script:
         data:
           widgets:
             - type: text
-              content: "{{ states('sensor.shopping_list') }}"
+              text: "{{ states('sensor.shopping_list') }}"
 ```
 
 ## License

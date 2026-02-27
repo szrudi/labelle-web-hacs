@@ -59,7 +59,7 @@ class LabelleWebPrintButton(CoordinatorEntity[LabelleWebCoordinator], ButtonEnti
 
     async def async_press(self) -> None:
         """Print a short test label."""
-        widgets = [{"type": "text", "content": "Hi"}]
+        widgets = [{"type": "text", "text": "Hi"}]
         try:
             await self._api.print_label(widgets)
         except Exception:
